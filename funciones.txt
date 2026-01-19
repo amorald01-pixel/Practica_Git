@@ -1,9 +1,7 @@
 /**
-* Fernando
-* @version 1
-* @since 1
-* Esta es mi primera versión de nada
+* Ander
+* @version 1.00
 */
-void Primera_funcion_Fernando()
+void Funcion_Ander()
 {
 }
