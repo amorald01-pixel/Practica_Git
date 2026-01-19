@@ -1,9 +1,9 @@
 /**
 * Ander
-* @version 1.01
-* @since 1.01
+* @version 1.02
+* @since 1.02
 */
 void Primera_funcion_Ander()
 {
-int a=0;
+int b=0;
 }
